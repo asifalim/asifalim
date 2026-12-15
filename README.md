@@ -35,9 +35,9 @@
 <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
 </a>
-                                                                                                                                                                                                                                           - <!-- Java -->
+                                                                                                                                                                                                   <!-- Java -->
 <a href="https://www.java.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="30" height="30"/>
 </a>
 
 <!-- Spring Boot -->
@@ -47,7 +47,7 @@
 
 <!-- Angular -->
 <a href="https://angular.io" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="angular" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="angular" width="30" height="30"/>
 </a>
 
 <!-- PostgreSQL -->
