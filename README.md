@@ -17,10 +17,10 @@
 
 ### About me
 <a href="https://www.facebook.com/profile.php?id=100006162766396" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Asif Alim" height="30" width="30" />
+  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Asif Alim" height="20" width="30" />
 </a>
 <a href="https://www.linkedin.com/in/alim-uddin-asif/" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Alim Uddin Asif" height="30" width="30" />
+  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Alim Uddin Asif" height="20" width="30" />
 </a>
 
 ### Skills:
